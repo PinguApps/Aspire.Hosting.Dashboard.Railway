@@ -87,6 +87,13 @@
         "mcr.microsoft.com/dotnet/aspire-dashboard"
       ],
       "enabled": false
+    },
+    {
+      "description": "Keep Roslyn at 5.12.x: PinguApps.CodeAnalysis analyzer fails (CS9057) on the SDK 11.0.101 compiler (5.12.0) when built against 5.13.0. Lift once global.json SDK bundles a matching compiler.",
+      "matchPackageNames": [
+        "Microsoft.CodeAnalysis.CSharp"
+      ],
+      "allowedVersions": "< 5.13.0"
     }
   ]
 }
