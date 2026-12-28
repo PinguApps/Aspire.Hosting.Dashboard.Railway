@@ -82,10 +82,6 @@ jobs:
           dotnet tool install -g Aspire.Cli --version 17.0.0
           echo "$HOME/.dotnet/tools" >> "$GITHUB_PATH"
 
-      - name: Prepare pinned Railway dependency
-        shell: pwsh
-        run: ./eng/Prepare-RailwayDependency.ps1
-
       - name: Restore solution
         run: dotnet restore Aspire.Hosting.Dashboard.Railway.slnx
 
